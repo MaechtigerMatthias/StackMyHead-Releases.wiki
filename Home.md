@@ -1,4 +1,4 @@
-# Stack My Head - A Community-First Polling Plugin
+# Stack My Head - A Polling Plugin
 
 Bring your players together, get to know each other better, and make decisions as a community — from fun questions like *“What’s your favorite minigame?”*, *“Cats or Dogs?”* to real questions like *“What server feature sould be next?”*.
 
