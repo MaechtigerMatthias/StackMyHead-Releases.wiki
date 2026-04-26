@@ -7,6 +7,8 @@ Polls are defined in a simple YAML file, fully chat-based, and can optionally be
 **Every vote becomes visible.**  
 Each player’s vote places their head into a growing stack in the world — with multiple stacking algorithms to choose from.
 
+<img width="896" height="512" alt="example" src="https://github.com/user-attachments/assets/ac4073b6-0ef9-4a47-b5f3-91a0912558cd" />
+
 ---
 
 ## Features at a Glance
