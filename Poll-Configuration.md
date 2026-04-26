@@ -8,15 +8,17 @@ All polls are defined in `plugins/StackMyHead/polls.yml`.
 
 ```yaml
 polls:
-  my-poll-id:                      # Unique ID — used in all commands, no spaces
+  my-poll-id:                      # Unique ID — used in all commands and is seen by players using /smh list, no spaces
     question: "Your question?"
     duration: "7d"                 # How long the poll stays open
     start: "2025-06-15"            # Optional: schedule for a future date
     creator: "Admin"               # Name shown in chat
-    stack-algorithm: STRAIGHT      # Visual style of the head stack
+    permission: "stackmyhead.poll.my-poll-id"  # Optional: only players with this node may vote
+    stack-algorithm: STRAIGHT      # Optional: Visual style of the head stack
+    head-scale: 1                  # Optional: Size of the heads (uses the armorstand scale attribute)
     options:
       - text: "Option A"
-        location: "world,100,64,200,0"   # In-world position for the head stack
+        location: "world,100,64,200,0"   # Optional: In-world position for the head stack
       - text: "Option B"                  # No location = chat-only, no armor stand
       - "Option C"                        # Short form (no location)
 ```
@@ -100,7 +102,7 @@ options:
 
 ## Stack algorithms
 
-See **[In-World Display](In-World-Display)** for a visual comparison of all 6 algorithms.
+See **[Visualize Polls](Visualize-Polls)** for a visual comparison of all 6 algorithms.
 
 | Value | Pattern |
 |-------|---------|
@@ -110,6 +112,16 @@ See **[In-World Display](In-World-Display)** for a visual comparison of all 6 al
 | `ZIGZAG` | Sharp left-right alternation |
 | `WAVE` | Smooth sine-wave swing |
 | `CONE` | Spreading outward cone |
+
+---
+
+## Head scale
+
+Default-Value is `1.0`. You can pick any size between `0.0625` and `16.0`. Bigger than `2.0` not recommened.
+
+| `head-scale: 0.2`| `head-scale: 1` | `head-scale: 2` |
+|--------|-----------|-----------|
+| <img width="867" height="1093" alt="Screenshot 2026-04-26 115852" src="https://github.com/user-attachments/assets/3b0a2ff5-a89c-4640-a738-eedeac440ec9" /> | <img width="865" height="1096" alt="Screenshot 2026-04-26 115921" src="https://github.com/user-attachments/assets/3aa5ff98-9d32-4f2a-b8f0-e53874042b2b" /> | <img width="855" height="1110" alt="Screenshot 2026-04-26 115950" src="https://github.com/user-attachments/assets/e7e6546a-9999-4d95-ada3-54f41fe4f270" /> |
 
 ---
 
