@@ -19,10 +19,7 @@ polls:
       - "Dogs 🐶"
 ```
 
-> **Tip:** The key `my-first-poll` is the poll's ID — it's used in all commands. No spaces allowed.
-
-<!-- TODO: Screenshot #5 — polls.yml open in a text editor showing the example above -->
-> 📸 *Screenshot: polls.yml in editor*
+> **Note:** The key `my-first-poll` is the poll's ID — it is shown to players in `/smh list`.
 
 ---
 
@@ -46,13 +43,12 @@ The plugin loads your poll immediately — no server restart needed.
 
 Your poll should appear under **Open Polls**. Click it (or run `/smh my-first-poll`) to see the detail view.
 
-<!-- TODO: Screenshot #6 — /smh my-first-poll showing clickable "Cats 🐱" and "Dogs 🐶" options -->
-> 📸 *Screenshot: poll detail with clickable options*
+<img width="auto" height="auto" alt="grafik" src="https://github.com/user-attachments/assets/ec621ba7-5887-465a-836d-80034de8f89a" />
+
 
 Click an option to vote. You'll see a confirmation:
 
-<!-- TODO: Screenshot #7 — vote confirmation message "You voted for Cats 🐱!" -->
-> 📸 *Screenshot: vote confirmation in chat*
+<img width="auto" height="auto" alt="grafik" src="https://github.com/user-attachments/assets/04a246e6-a878-4186-8021-97dad35e028a" />
 
 ---
 
@@ -65,5 +61,5 @@ Your poll is live. Players with the `stackmyhead.vote` permission (default: ever
 ## What's next?
 
 - ➡️ **[Poll Configuration](Poll-Configuration)** — start dates, algorithms, in-world locations
-- ➡️ **[In-World Display](In-World-Display)** — set up head stacks and text stands
+- ➡️ **[Visualize Polls](Visualize-Polls)** — set up head stacks and text stands
 - ➡️ **[Button Voting](Button-Voting)** — let players vote by clicking a block
