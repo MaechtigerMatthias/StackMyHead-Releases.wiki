@@ -15,7 +15,7 @@
 ---
 
 **Features**
-- [Visualize Polls](In-World-Display)
+- [Visualize Polls](Visualize-Polls)
 - [Button Voting](Button-Voting)
 - [Commands](Commands)
 
