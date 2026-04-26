@@ -121,7 +121,7 @@ Default-Value is `1.0`. You can pick any size between `0.0625` and `16.0`. Bigge
 
 | `head-scale: 0.2`| `head-scale: 1` | `head-scale: 2` |
 |--------|-----------|-----------|
-| <img width="867" height="1093" alt="Screenshot 2026-04-26 115852" src="https://github.com/user-attachments/assets/3b0a2ff5-a89c-4640-a738-eedeac440ec9" /> | <img width="865" height="1096" alt="Screenshot 2026-04-26 115921" src="https://github.com/user-attachments/assets/3aa5ff98-9d32-4f2a-b8f0-e53874042b2b" /> | <img width="855" height="1110" alt="Screenshot 2026-04-26 115950" src="https://github.com/user-attachments/assets/e7e6546a-9999-4d95-ada3-54f41fe4f270" /> |
+| <img width="auto" height="auto" alt="Screenshot 2026-04-26 115852" src="https://github.com/user-attachments/assets/3b0a2ff5-a89c-4640-a738-eedeac440ec9" /> | <img width="auto" height="auto" alt="Screenshot 2026-04-26 115921" src="https://github.com/user-attachments/assets/3aa5ff98-9d32-4f2a-b8f0-e53874042b2b" /> | <img width="auto" height="auto" alt="Screenshot 2026-04-26 115950" src="https://github.com/user-attachments/assets/e7e6546a-9999-4d95-ada3-54f41fe4f270" /> |
 
 ---
 
