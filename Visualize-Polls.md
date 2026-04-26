@@ -80,67 +80,51 @@ Remove them when you're done:
 
 ## 6 Stack Algorithms
 
-Set `stack-algorithm` in `polls.yml` to choose how heads are arranged. All examples below use the same 20-head dataset.
+Set `stack-algorithm` in `polls.yml` to choose how heads are arranged. All examples below use the same 10-head dataset.
 
 ---
 
 ### STRAIGHT
 Heads stack in a clean vertical column.
 
-<!-- TODO: Screenshot #9 — STRAIGHT algorithm with ~20 heads -->
-> 📸 *Screenshot: STRAIGHT stack*
+<img width="894" height="1116" alt="Screenshot 2026-04-26 113557" src="https://github.com/user-attachments/assets/74b25b03-ec8b-45ad-8173-e8b1def50271" />
 
-Best for: clean builds, narrow spaces.
 
 ---
+
 
 ### WOBBLE
 Heads drift slightly left and right as they rise — organic, handpiled look.
 
-<!-- TODO: Screenshot #10 — WOBBLE algorithm with ~20 heads -->
-> 📸 *Screenshot: WOBBLE stack*
-
-Best for: casual polls, relaxed builds.
+<img width="910" height="1111" alt="Screenshot 2026-04-26 113640" src="https://github.com/user-attachments/assets/eef85953-10a6-4f20-907a-37c49a70ce4a" />
 
 ---
 
 ### SPIRAL
 Heads rotate in a helix around a central axis.
 
-<!-- TODO: Screenshot/GIF #11 — SPIRAL algorithm with ~20 heads, preferably a GIF to show the rotation -->
-> 📸 *GIF/Screenshot: SPIRAL stack*
-
-Best for: eye-catching centerpieces.
+<img width="868" height="1049" alt="Screenshot 2026-04-26 114701" src="https://github.com/user-attachments/assets/f48fd2ff-7b39-4d74-bff4-1862b7be8610" />
 
 ---
 
 ### ZIGZAG
 Heads alternate sharply left and right as they rise.
 
-<!-- TODO: Screenshot #12 — ZIGZAG algorithm with ~20 heads -->
-> 📸 *Screenshot: ZIGZAG stack*
-
-Best for: bold, angular builds.
+<img width="897" height="1096" alt="Screenshot 2026-04-26 113802" src="https://github.com/user-attachments/assets/3cacbedb-c2b5-4a07-ba90-6baf9c916830" />
 
 ---
 
 ### WAVE
 Heads swing smoothly back and forth in a sine wave.
 
-<!-- TODO: Screenshot #13 — WAVE algorithm with ~20 heads -->
-> 📸 *Screenshot: WAVE stack*
-
-Best for: flowing, decorative areas.
+<img width="908" height="1096" alt="Screenshot 2026-04-26 113825" src="https://github.com/user-attachments/assets/0514728c-2036-4172-a5ed-f3e38e354b59" />
 
 ---
 
 ### CONE
 Heads fan outward as they rise, forming a pyramid/cone shape.
 
-<!-- TODO: Screenshot #14 — CONE algorithm with ~20 heads, ideally from above to show the spread -->
-> 📸 *Screenshot: CONE stack (front and top view)*
-
-Best for: wide open spaces, impressive tallies.
+<img width="876" height="1101" alt="Screenshot 2026-04-26 113856" src="https://github.com/user-attachments/assets/7c1e4b48-2356-4904-beff-2cc475472839" />
 
 ---
 
