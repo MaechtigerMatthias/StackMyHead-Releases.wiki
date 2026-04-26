@@ -31,6 +31,10 @@ Admins define polls in a simple YAML file. Players vote via **clickable chat** o
 **Closed poll results** — percentages and voter names:
 <img width="985" height="314" alt="grafik" src="https://github.com/user-attachments/assets/f808c007-1075-48f8-8cab-f189cbed6995" />
 
+
+** Visualized poll** — with a configured head-scale of `2.0`
+<img width="auto" height="auto" alt="Screenshot 2026-04-26 105356" src="https://github.com/user-attachments/assets/f498655f-6f84-4f7c-bd17-31e4b06da16b" />
+
 ---
 
 ## Quick start
