@@ -20,16 +20,6 @@ The poll ID (the YAML key like `my-poll`) is how votes are stored in `votes.yml`
 
 ---
 
-### Players click a button but nothing happens
-
-Check the following:
-- The admin must be within **5 blocks** of the button when running `/smh setbutton`
-- The block must be a `*_BUTTON` type (oak, stone, birch, etc.) — levers and pressure plates don't work
-- The poll must be **ACTIVE** — clicking a button for a PENDING or CLOSED poll shows an error
-- The player needs the `stackmyhead.vote` permission (default: all players)
-
----
-
 ### Can I close a poll manually before it expires?
 
 Not with a command yet — manual close is a planned feature. As a workaround: set `duration` to `1m` in `polls.yml` and run `/smh reload`. The poll will close on the next access after 1 minute.
