@@ -2,7 +2,7 @@
 
 StackMyHead places invisible armor stands in the world to visualize your polls. You control exactly where each element appears.
 
-<img width="1932" height="1173" alt="grafik" src="https://github.com/user-attachments/assets/0fd04983-bc84-412d-87f6-d7d09c048321" />
+<img src="https://github.com/user-attachments/assets/0fd04983-bc84-412d-87f6-d7d09c048321" style="max-width: 70%; height: auto;">
 
 ---
 
