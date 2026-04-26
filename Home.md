@@ -1,22 +1,36 @@
-# StackMyHead
+# Stack My Head - A Community-First Polling Plugin
 
-> **Community polls for Minecraft — visualized as stacked player heads in the world.**
+Bring your players together, get to know each other better, and make decisions as a community — from fun questions like *“What’s your favorite minigame?”*, *“Cats or Dogs?”* to real questions like *“What server feature sould be next?”*.
 
-Admins define polls in a simple YAML file. Players vote via **clickable chat** or **physical button blocks**. Every vote places the player's head on a growing stack in the world — so your community can literally *see* who voted for what.
+Polls are defined in a simple YAML file, fully chat-based, and can optionally be visualized in creative ways.
 
-<!-- TODO: GIF #1 — "Wow moment": player clicks a chat option → their head floats up and lands on the stack -->
-> 📸 *Replace this block with your showcase GIF once you've recorded it in-game.*
+**Every vote becomes visible.**  
+Each player’s vote places their head into a growing stack in the world — with multiple stacking algorithms to choose from.
 
 ---
 
-## Features at a glance
+## Features at a Glance
 
 | | | |
 |---|---|---|
-| 🗳️ **Chat Voting** | 🔘 **Button Voting** | 🎨 **Visualize Polls** |
-| Clickable options right in chat | Link any button block to a poll | Display polls in creative visual ways |
-| ⏰ **Scheduled Polls** | 🧩 **Customizable Displays** | 🚀 **Easy Setup** |
-| Set a future start date | Shape every visual aspect of your polls | Start your first poll in minutes — [Guide](Your-First-Poll.md) |
+| 🗳️ **Chat Voting** | 🔘 **Button Voting** | 🧱 **Head Stacks** |
+| Vote directly via clickable chat options | Link any button block to a poll | Multiple algorithms to visualize votes as head stacks |
+| 📅 **Scheduled Polls** | 🧩 **Highly Customizable** | 🔐 **Per-Poll Permissions** |
+| Create, schedule, and end polls anytime | Full control over layout and placement | Define permissions for each individual poll |
+| 🎨 **Custom Displays** | 🚀 **Easy Setup** | 🔌 **Flexible Integrations** |
+| Use your own text or disable built-in displays | Create your first poll in minutes — [Guide](Your-First-Poll.md) | Combine with plugins like DecentHolograms |
+
+---
+
+## Why Your Community Will Love It
+
+- Perfect for community questions and server decisions  
+- Makes voting visible and interactive  
+- Fully chat-based, with optional visual enhancements  
+- Extremely flexible — use only the features you need  
+- Freedom to design everything your way: buttons, head stacks, and text placement  
+
+You can even skip the built-in display system entirely and use external plugins for visuals — while still leveraging head stacks and button interactions.
 
 ---
 
