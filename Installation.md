@@ -40,9 +40,6 @@ plugins/
         └── de.yml
 ```
 
-<!-- TODO: Screenshot #4 — the plugins/StackMyHead/ folder in a file manager or terminal after first start -->
-> 📸 *Screenshot: folder contents after first server start*
-
 ---
 
 ## Verify it works
